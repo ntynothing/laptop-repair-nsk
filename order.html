@@ -60,6 +60,8 @@
       <script>
         document.getElementById('order-form').addEventListener('submit', function (e) {
           e.preventDefault();
+          if (window.ym) { ym(115187510, 'reachGoal', 'order_submit'); }
+          if (window.gtag) { gtag('event', 'generate_lead'); }
           document.getElementById('form-msg').textContent = 'Спасибо! Это учебный сайт, заявка не отправляется.';
         });
       </script>
