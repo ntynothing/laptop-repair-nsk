@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /temp/
 Disallow: /cache/
 
-Sitemap: https://LOGIN.github.io/laptop-repair-nsk/sitemap.xml
+Sitemap: https://ntynothing.github.io/laptop-repair-nsk/sitemap.xml
